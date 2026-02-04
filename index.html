@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>To-Do List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>To-Do List</h1>
+
+    <!-- Add Task Section -->
+    <div class="input-container">
+        <input type="text" id="taskName" placeholder="Item Name">
+        <input type="date" id="deadline">
+        <select id="priority">
+            <option value="">Priority</option>
+            <option value="High">High</option>
+            <option value="Medium">Medium</option>
+            <option value="Low">Low</option>
+        </select>
+        <button onclick="addTask()">Add Item</button>
+    </div>
+
+    <!-- Today's Tasks -->
+    <h2>Today's TodoList</h2>
+    <div id="todayTasks"></div>
+
+    <!-- Future Tasks -->
+    <h2>Future TodoList</h2>
+    <div id="futureTasks"></div>
+
+    <!-- Completed Tasks -->
+    <h2>Completed TodoList</h2>
+    <div id="completedTasks"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
